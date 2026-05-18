@@ -1,5 +1,14 @@
 # Mobile Wallet Document Builder
 
+> **⚠️ This repository has been moved**
+>
+> This project is now part of a monorepo and can be found at:
+> https://github.com/govuk-one-login/mobile-wallet-example-credential-issuer
+>
+> This repository was archived in May 2026.
+> 
+> No further updates, bug fixes, or security patches will be provided for this repository.
+
 ## Overview
 
 A service for creating and storing test documents used by the GOV.UK Wallet credential issuer to issue the corresponding digital credentials. Once a document is created, the service displays the credential offer returned by the issuer, which can then be consumed by GOV.UK Wallet.
